@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5b1d7b35ac3483e42995ae6830c78fd4
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 100431
+  packageName: Cursed Toys
+  packageVersion: 1.0
+  assetPath: Assets/Cursed_Toys/_DemoScenes/URP/DemoScene/GlobalVolumeProfile.asset
+  uploadId: 612939

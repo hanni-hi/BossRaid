@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 82cee8fa0e3735e428f65b1b1cf0c9cc
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 100431
+  packageName: Cursed Toys
+  packageVersion: 1.0
+  assetPath: Assets/Cursed_Toys/_DemoScenes/HDRP/Demo_Timeline.playable
+  uploadId: 612939

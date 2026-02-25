@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 9505db7539fa03843bbdbf354fd51ff4
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 100431
+  packageName: Cursed Toys
+  packageVersion: 1.0
+  assetPath: Assets/Cursed_Toys/_DemoScenes/HDRP/DemoScene/SkyandFogSettingsProfile.asset
+  uploadId: 612939
